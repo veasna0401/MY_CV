@@ -1,0 +1,15 @@
+name: cv_app
+description: CV of Chhuon Veasna
+publish_to: none
+version: 1.0.0
+environment:
+  sdk: ^3.0.0
+dependencies:
+  flutter:
+    sdk: flutter
+  url_launcher: ^6.3.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/studio.jpg
+    - assets/outdoor.jpg
